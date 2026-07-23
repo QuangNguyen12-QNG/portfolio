@@ -19,8 +19,7 @@ export const siteConfig = {
   },
   social: {
     linkedin: 'https://www.linkedin.com/in/quang-nguyen-1b6066355/',
-    // TODO: confirm GitHub profile URL with the owner.
-    github: 'https://github.com/',
+    github: 'https://github.com/QuangNguyen12-QNG',
     email: 'mailto:quangnguyen12032004@gmail.com',
   },
 } as const;
